@@ -1,0 +1,1 @@
+[마그마게임](https://kmagma.com/)
